@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "source": "uchebny_plan_5-8_semestr.md",
+    "specialty": "09.02.07 «Информационные системы и программирование», квалификация «программист».",
+    "importedAt": "2026-12-11T16:36:16.891Z",
+    "sourceHash": "sha256:02230ad0c92d7bd9ae6b011cca4a6e830180235d2ef65e1a4f79dc4369f2805c",
+    "note": "«Всего» — максимальная нагрузка, включая консультации. «Занятия» — обязательные часы, входят в «Всего». Практики в «Итого» не входят."
+  },
+  "semesters": [
+    {
+      "id": 5,
+      "title": "Семестр 5",
+      "course": 3,
+      "weeks": 15,
+      "disciplines": [
+        {
+          "key": "ОГСЭ.01",
+          "index": "ОГСЭ.01",
+          "name": "Основы философии",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.02",
+          "index": "ОГСЭ.02",
+          "name": "История",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.04",
+          "index": "ОГСЭ.04",
+          "name": "Иностранный язык в профессиональной деятельности",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.05",
+          "index": "ОГСЭ.05",
+          "name": "Физическая культура",
+          "totalHours": 45,
+          "classHours": 43,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ЕН.01",
+          "index": "ЕН.01",
+          "name": "Теория вероятностей и математическая статистика",
+          "totalHours": 45,
+          "classHours": 41,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ЕН.02",
+          "index": "ЕН.02",
+          "name": "Информатика: алгоритмизация и программирование",
+          "totalHours": 45,
+          "classHours": 41,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.02",
+          "index": "ОП.02",
+          "name": "Архитектура аппаратных средств",
+          "totalHours": 60,
+          "classHours": 56,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.03",
+          "index": "ОП.03",
+          "name": "Информационные технологии",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.04",
+          "index": "ОП.04",
+          "name": "Программирование на языках высокого уровня",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.05",
+          "index": "ОП.05",
+          "name": "Основы проектирования баз данных",
+          "totalHours": 60,
+          "classHours": 56,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.01.02",
+          "index": "МДК.01.02",
+          "name": "Поддержка и тестирование программных модулей",
+          "totalHours": 75,
+          "classHours": 71,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.01",
+          "index": "МДК.02.01",
+          "name": "Технология разработки программного обеспечения",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.03",
+          "index": "МДК.02.03",
+          "name": "Математическое моделирование",
+          "totalHours": 30,
+          "classHours": 28,
+          "consultationHours": null,
+          "exam": null
+        }
+      ],
+      "totals": {
+        "totalHours": 540,
+        "classHours": 504
+      },
+      "practices": [
+        {
+          "index": "УП.02.01",
+          "kind": "Учебная",
+          "hours": 72,
+          "weeks": 2
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Семестр 6",
+      "course": 3,
+      "weeks": 18,
+      "disciplines": [
+        {
+          "key": "ОГСЭ.01",
+          "index": "ОГСЭ.01",
+          "name": "Основы философии",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.02",
+          "index": "ОГСЭ.02",
+          "name": "История",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.04",
+          "index": "ОГСЭ.04",
+          "name": "Иностранный язык в профессиональной деятельности",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОГСЭ.05",
+          "index": "ОГСЭ.05",
+          "name": "Физическая культура",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ЕН.03",
+          "index": "ЕН.03",
+          "name": "Дискретная математика с элементами математической логики",
+          "totalHours": 54,
+          "classHours": 52,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.04",
+          "index": "ОП.04",
+          "name": "Программирование на языках высокого уровня",
+          "totalHours": 72,
+          "classHours": 70,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.09",
+          "index": "ОП.09",
+          "name": "Безопасность жизнедеятельности",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.01.03",
+          "index": "МДК.01.03",
+          "name": "Разработка мобильных приложений",
+          "totalHours": 90,
+          "classHours": 86,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.01.04",
+          "index": "МДК.01.04",
+          "name": "Системное программирование",
+          "totalHours": 72,
+          "classHours": 68,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.01",
+          "index": "МДК.02.01",
+          "name": "Технология разработки программного обеспечения",
+          "totalHours": 36,
+          "classHours": 34,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.04",
+          "index": "МДК.02.04",
+          "name": "Программные решения для бизнеса (есть курсовой проект)",
+          "totalHours": 144,
+          "classHours": 138,
+          "consultationHours": null,
+          "exam": null
+        }
+      ],
+      "totals": {
+        "totalHours": 648,
+        "classHours": 618
+      },
+      "practices": [
+        {
+          "index": "ПП.01.01",
+          "kind": "Производственная",
+          "hours": 180,
+          "weeks": 5
+        },
+        {
+          "index": "ПП.02.01",
+          "kind": "Производственная",
+          "hours": 72,
+          "weeks": 2
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Семестр 7",
+      "course": 4,
+      "weeks": 13,
+      "disciplines": [
+        {
+          "key": "ОГСЭ.03",
+          "index": "ОГСЭ.03",
+          "name": "Психология общения",
+          "totalHours": 39,
+          "classHours": 35,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.07",
+          "index": "ОП.07",
+          "name": "Компьютерные сети",
+          "totalHours": 39,
+          "classHours": 37,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.08",
+          "index": "ОП.08",
+          "name": "Основы менеджмента и предпринимательской деятельности",
+          "totalHours": 39,
+          "classHours": 37,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.09",
+          "index": "ОП.09",
+          "name": "Безопасность жизнедеятельности",
+          "totalHours": 39,
+          "classHours": 37,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.01",
+          "index": "МДК.02.01",
+          "name": "Технология разработки программного обеспечения",
+          "totalHours": 52,
+          "classHours": 50,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.02.02",
+          "index": "МДК.02.02",
+          "name": "Инструментальные средства разработки программного обеспечения",
+          "totalHours": 52,
+          "classHours": 48,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.04.01",
+          "index": "МДК.04.01",
+          "name": "Внедрение и поддержка компьютерных систем",
+          "totalHours": 78,
+          "classHours": 74,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.04.03",
+          "index": "МДК.04.03",
+          "name": "Интеллектуальные системы и технологии",
+          "totalHours": 39,
+          "classHours": 37,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.04.04",
+          "index": "МДК.04.04",
+          "name": "Конфигурирование информационных систем на платформе «1С:Предприятие»",
+          "totalHours": 26,
+          "classHours": 24,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.11.01",
+          "index": "МДК.11.01",
+          "name": "Технология разработки и защиты баз данных",
+          "totalHours": 65,
+          "classHours": 61,
+          "consultationHours": null,
+          "exam": null
+        }
+      ],
+      "totals": {
+        "totalHours": 468,
+        "classHours": 440
+      },
+      "practices": [
+        {
+          "index": "УП.02.01",
+          "kind": "Учебная",
+          "hours": 36,
+          "weeks": 1
+        },
+        {
+          "index": "УП.04.01",
+          "kind": "Учебная",
+          "hours": 72,
+          "weeks": 2
+        },
+        {
+          "index": "УП.11.01",
+          "kind": "Учебная",
+          "hours": 36,
+          "weeks": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Семестр 8",
+      "course": 4,
+      "weeks": 8,
+      "disciplines": [
+        {
+          "key": "ОП.11",
+          "index": "ОП.11",
+          "name": "Экономика отрасли",
+          "totalHours": 48,
+          "classHours": 46,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "ОП.12",
+          "index": "ОП.12",
+          "name": "Правовое обеспечение профессиональной деятельности",
+          "totalHours": 40,
+          "classHours": 38,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.04.02",
+          "index": "МДК.04.02",
+          "name": "Обеспечение качества функционирования компьютерных систем",
+          "totalHours": 112,
+          "classHours": 108,
+          "consultationHours": null,
+          "exam": null
+        },
+        {
+          "key": "МДК.04.04",
+          "index": "МДК.04.04",
+          "name": "Конфигурирование информационных систем на платформе «1С:Предприятие»",
+          "totalHours": 88,
+          "classHours": 86,
+          "consultationHours": null,
+          "exam": null
+        }
+      ],
+      "totals": {
+        "totalHours": 288,
+        "classHours": 278
+      },
+      "practices": [
+        {
+          "index": "ПП.02.01",
+          "kind": "Производственная",
+          "hours": 144,
+          "weeks": 4
+        },
+        {
+          "index": "ПП.04.01",
+          "kind": "Производственная",
+          "hours": 72,
+          "weeks": 2
+        },
+        {
+          "index": "ПП.11.01",
+          "kind": "Производственная",
+          "hours": 144,
+          "weeks": 4
+        }
+      ]
+    }
+  ]
+}

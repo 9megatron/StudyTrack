@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>StudyTrack</title>
+    <meta name="description" content="StudyTrack — прогресс по дисциплинам на основе расписания колледжа" />
+    <meta name="theme-color" content="#0d1117" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="StudyTrack" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-name">StudyTrack</span>
+          <span class="brand-sub" id="sync-meta"></span>
+        </div>
+        <button class="icon-btn" type="button" id="refresh" aria-label="Обновить расписание" title="Обновить расписание">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+            <path
+              d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </header>
+
+      <div id="status" class="status-slot"></div>
+
+      <main class="main">
+        <section class="controls">
+          <label class="field field-semester">
+            <span class="field-label">Семестр</span>
+            <div class="select-wrap">
+              <select id="semester" aria-label="Выбор семестра"></select>
+            </div>
+          </label>
+          <label class="field field-search">
+            <span class="field-label">Поиск</span>
+            <input
+              id="search"
+              type="search"
+              inputmode="search"
+              placeholder="Дисциплина или индекс"
+              autocomplete="off"
+              autocapitalize="off"
+              spellcheck="false"
+              aria-label="Поиск по дисциплинам"
+            />
+          </label>
+        </section>
+
+        <section id="summary" class="summary" aria-live="polite"></section>
+
+        <section id="list" class="list" aria-live="polite"></section>
+
+        <section id="practice-block" class="practice-block" hidden>
+          <h2 class="section-title">Практика</h2>
+          <div id="practice" class="list" aria-live="polite"></div>
+        </section>
+
+        <details id="diag" class="diag">
+          <summary>
+            <span>Диагностика</span>
+            <span class="diag-count" id="diag-count"></span>
+          </summary>
+          <div id="diag-body" class="diag-body"></div>
+        </details>
+      </main>
+
+      <footer class="footer">
+        <button class="link-btn" type="button" id="settings-open">Настройки</button>
+        <span class="footer-note" id="footer-note">Academic hours only</span>
+      </footer>
+    </div>
+
+    <dialog id="settings" class="dialog">
+      <form method="dialog" class="dialog-form" id="settings-form">
+        <h2>Настройки</h2>
+
+        <label class="field">
+          <span class="field-label">Учебная группа</span>
+          <div class="row">
+            <input id="set-group-id" type="number" inputmode="numeric" min="1" step="1" placeholder="id" />
+            <input id="set-group-name" type="text" placeholder="название" />
+          </div>
+          <span class="hint">Id группы берётся с сайта timetable.ptpit.ru (24ИСП1 — 415).</span>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Адрес общего хранилища</span>
+          <input id="set-server" type="url" placeholder="https://ваш-сервер" />
+          <span class="hint">Необязательно. Нужен для синхронизации двух устройств.</span>
+        </label>
+
+        <label class="field">
+          <span class="field-label">Токен доступа</span>
+          <input id="set-token" type="password" placeholder="токен из файла server-config.json" />
+        </label>
+
+        <div class="dialog-actions">
+          <button class="btn btn-primary" type="submit" value="save" id="settings-save">Сохранить</button>
+          <button class="btn" type="button" id="settings-cancel">Отмена</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

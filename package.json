@@ -1,0 +1,22 @@
+{
+  "name": "studytrack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StudyTrack — трекер учебного прогресса по расписанию ПТПИТ",
+  "scripts": {
+    "start": "node server/index.mjs",
+    "build": "node tools/build-pwa.mjs",
+    "preview": "node tools/serve-static.mjs",
+    "import": "node tools/import-curriculum.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "check": "node tools/check-live.mjs",
+    "pwa": "node tools/check-pwa.mjs",
+    "ui": "node tools/ui-check.mjs",
+    "shots": "node tools/screenshot.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
